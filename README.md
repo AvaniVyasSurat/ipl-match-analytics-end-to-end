@@ -4,6 +4,9 @@
 **Tools & Tech Stack:** Python (`pandas`, `numpy`, `matplotlib`, `seaborn`) • MySQL 8+ • Microsoft Power BI (Power Query & DAX)
 
 ---
+## Dashboard Preview
+![Executive Overview](page1_executive_overview.png)
+![Venue & Team Strategy](page2_venue_strategy.png)
 
 ## 1. Project Overview & Business Problem
 In T20 cricket, the toss-winning captain must immediately decide whether to **bat** or **field** first with limited information about pitch and dew conditions. This end-to-end project analyzes **756 IPL matches across 12 seasons (2008–2019)** to answer:
